@@ -11,7 +11,7 @@
 The details of how to run Spatial-DC are provided [Tutorial](doc/index.md).
 
 ## Questions
-If you have any suggestions/ideas for Spatial-DC or have issues trying to use it, you can contact us at liy2020@mail.sustech.edu.cn.
+If you have any suggestions for Spatial-DC or have issues trying to use it, you can contact us at liy2020@mail.sustech.edu.cn.
 
 ## Disclaimer
 This tool is for research purpose and not approved for clinical use.
